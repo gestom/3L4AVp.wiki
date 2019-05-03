@@ -5,7 +5,7 @@
 1. Download [datasets](https://drive.google.com/drive/folders/1q-TYpEsXbOFAGEOiAsgqJq6W0uqpg2o8?usp=sharing) to some directory.
 2. Download the code from this repository, compile the code and source the workspace
 3. Run the launch file _roslaunch_ _radar_ _radar.launch_
-4. In separate window run the downloaded rosbag labelled as _no\_smoke_ to start the training process. (For evaluating the experiments for hazy conditions, after finishing the rosbag run rosbag labelled as _smoke_). This creates a log file with the positions located in _~/.ros/log/latest_ directory named _evaluator-4-stdout.log_
+4. In separate window run the downloaded rosbag labelled as _normal_ to start the training process. _rosbag_ _play_ _--clock_  _/path/to/rosbag/normal.bag_ (For evaluating the experiments for hazy conditions, after finishing the rosbag run rosbag labelled as _smoke_). This creates a log file with the positions located in _~/.ros/log/latest_ directory named _evaluator-4-stdout.log_
 
 #### To perform sensor fusion and evaluation:
 
