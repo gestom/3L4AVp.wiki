@@ -9,8 +9,5 @@ To perform training and classification:
 
 To perform sensor fusion and evaluation:
 
-1. Go to the *scripts* folder, which contains the *sensor_fusion* module version for offline processing and data evaluation. The folder also 
-1. Go to the repository directory and compile the code
-1. Run the code _./compute_ _~/.ros/log/latest/evaluator-4-stdout.log_ _1_ 
-1. Leading to results showing the evolution of the average error of Radar, Lidar, Kalman filter and switching filter
- 
+1. Go to the *scripts* folder, which contains the *sensor_fusion* module version for offline processing and data evaluation. The folder should have log files *normal.txt* and *haze.txt*, which contain positions from the lidar-based pedestrian detection* and *classification and learning* module.
+1. Run the *./process.sh* script. It should pass the aforementioned files through the sensor fusion module and draw results, which should look similar to Fig 3 and Fig 4 in the submitted paper.
