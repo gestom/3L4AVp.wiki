@@ -8,15 +8,15 @@
 
 2. Download the [dataset](https://drive.google.com/open?id=1YxJbbr8kPy7CBzawk8L8eXG9rqO35R7m) to some directory.
 
-3. Move the code repository inside the catkin workspace, and run _catkin_make_ to compile. If an error appears about missing person messages, run _catkin_make_ again.
+3. Move the code repository inside the catkin workspace, and run `catkin_make` to compile. If an error appears about missing person messages, run `catkin_make` again.
 
 3.5 Optionally for SVM visualisation, copy over the _grid.py_ inside the repository to `~/.ros/` and make executable: `chmod +x grid.py`
 
 4. Make sure the catkin workspace is sourced.
 
-5. Run the launch file _roslaunch_ _radar_ _radar.launch_
+5. Run the launch file `roslaunch radar radar.launch`
 
-6. In another window, run the rosbag dataset downloaded earlier: _rosbag_ _play_ _dataset.bag_ _--clock_
+6. In another window, run the rosbag dataset downloaded earlier: `rosbag play dataset.bag --clock`
 Please note that if you are using the grid.py visualisation and have slow disk io speeds, you may see slight different results as the visualisation slows the playback considerably causing the system to occasionally miss messages, impacting the SVM.
 	If this is the case, either disable the visualisation (move/rename/delete grid.py), or slow down the rosbag by appending '-r 0.5' for example to playback at half speed
 
