@@ -10,7 +10,7 @@
 
 3. Move the code repository inside the catkin workspace, and run _catkin_make_ to compile. If an error appears about missing person messages, run _catkin_make_ again.
 
-3.5 Optionally for SVM visualisation, copy over the grid.py inside the repository to ~/.ros/ and make executable: chmod +x grid.py
+3.5 Optionally for SVM visualisation, copy over the _grid.py_ inside the repository to `~/.ros/` and make executable: `chmod +x grid.py`
 
 4. Make sure the catkin workspace is sourced.
 
