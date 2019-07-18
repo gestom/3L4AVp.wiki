@@ -17,12 +17,12 @@
 5. Run the launch file `roslaunch radar radar.launch`
 
 6. In another window, run the rosbag dataset downloaded earlier: `rosbag play dataset.bag --clock`
-Please note that if you are using the grid.py visualisation and have slow disk io speeds, you may see slight different results as the visualisation slows the playback considerably causing the system to occasionally miss messages, impacting the SVM.
-	If this is the case, either disable the visualisation (move/rename/delete grid.py), or slow down the rosbag by appending '-r 0.5' for example to playback at half speed
+Please note that if you are using the _grid.py_ visualisation and have slow disk io speeds, you may see slight different results as the visualisation slows the playback considerably causing the system to occasionally miss messages, impacting the SVM.
+	If this is the case, either disable the visualisation (move/rename/delete _grid.py_), or slow down the rosbag by appending '-r 0.5' to the command for example, to playback at half speed.
 
-7. You should now see the lidar, leg detector, radar points. and optionally also the svm training image
+7. You should now see the lidar, leg detector, radar points. and optionally also the SVM training image
 
-This now creates a log file with the positions located in _~/.ros/log/latest_ directory named _evaluator-4-stdout.log_
+This now creates a log file with the positions located in `~/.ros/log/latest` directory named _evaluator-4-stdout.log_
 
 #### To perform sensor fusion and evaluation:
 
