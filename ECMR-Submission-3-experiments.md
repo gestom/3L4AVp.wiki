@@ -16,7 +16,7 @@
 
 5. Run the launch file _roslaunch_ _radar_ _radar.launch_
 
-6. In another window, run the rosbag dataset downloaded earlier: _rosbag_ _play_ _2019-07-17-13-49-54.bag_ _--clock_
+6. In another window, run the rosbag dataset downloaded earlier: _rosbag_ _play_ _dataset.bag_ _--clock_
 Please note that if you are using the grid.py visualisation and have slow disk io speeds, you may see slight different results as the visualisation slows the playback considerably causing the system to occasionally miss messages, impacting the SVM.
 	If this is the case, either disable the visualisation (move/rename/delete grid.py), or slow down the rosbag by appending '-r 0.5' for example to playback at half speed
 
