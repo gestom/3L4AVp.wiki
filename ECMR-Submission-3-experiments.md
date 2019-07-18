@@ -28,10 +28,9 @@ This now creates a log file with the positions located in `~/.ros/log/latest` di
 
 
 
-1. To recreate the graphs from our paper, move the log file created above inside the code you downloaded earlier, inside 3L4AVp/evaluation and rename it to _all.txt_
+1. To recreate the graphs from our paper, move the log file created above inside the code you downloaded earlier, inside `3L4AVp/evaluation` folder, and rename it to _all.txt_
 
 2. Run the **./process.sh** script. It should pass the aforementioned files through the sensor fusion module and draw results, which should look similar to Fig 3 and Fig 4 in the submitted paper.
-
-2. Run process.sh to create the graphs. This will create all the images as .pdf files - all.pdf, haze.pdf, normal.pdf
+This will create all the images as _.pdf_ files - _all.pdf_, _haze.pdf_, _normal.pdf_.
 	If you receive a complaint about okular not being recognised, this is just a program to open the files, you can skip this and open the pdfs manually.
 
