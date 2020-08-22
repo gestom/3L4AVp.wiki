@@ -18,7 +18,7 @@ Then, run `catkin_make`
 To use online learning for radar-based human model (radar_detector_ol.cpp), make sure:
 
     You have libsvm (sudo apt-get install libsvm-dev libsvm-tools)
-    You have grid.py (must be executable chmod +x) in .ros
+    You copy radar/grid.py into ~/.ros and make it executable chmod +x)
 
 For the Pointnet, you will also need:
 
