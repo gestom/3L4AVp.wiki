@@ -26,10 +26,11 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 # Experiment 3
 
-Experiment 3's rosbags are in the multi folder.
+Experiment 3's rosbags are in the _multi_ folder.
 
-To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
+To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs.
 
+  `rm ~/.ros/log/latest/sensor_fusion*`  
   `roslaunch radar radar-exp3.launch`
   `rosbag play --clock one-before-training.bag`
 
