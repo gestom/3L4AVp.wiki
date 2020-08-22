@@ -2,6 +2,10 @@ Before starting, you will need ROS:
 
   http://wiki.ros.org/melodic/Installation/Ubuntu
 
+You will also need:
+
+`liborocos-bfl-dev`
+
 Create a catkin workspace.
 
 Then, in the src folder, you will need to install the following packages:
