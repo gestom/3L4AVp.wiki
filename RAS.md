@@ -9,6 +9,7 @@ There is one folder corresponding to each experiment.
 The smoke folder is for experiment 1.
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
+
   `roslaunch radar radar-exp1.launch`
   `rosbag play --clock dataset-002.bag`
 
@@ -18,6 +19,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 In the rosbags folder, moving is for experiment 2.
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
+
   `roslaunch radar radar-exp2.launch`
   `rosbag play --clock radar2.bag`
 
@@ -27,8 +29,18 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 Experiment 3's rosbags are in the multi 
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
-  `roslaunch radar radar-exp1.launch`
-  `rosbag play --clock dataset-002.bag`
+
+  `roslaunch radar radar-exp3.launch`
+  `rosbag play --clock one-before-training.bag`
+
+This will train the networks.
+For the purposes of recreating the graphs, we then remove the training information:
+
+`echo "" > ~/.ros/log/latest/sensor-fusion-8.log && echo "" > ~/.ros/log/latest/evaluator-4.log`
+
+Now, you can run the rosbag with multiple people walking round:
+
+  `rosbag play --clock two.bag`
 
 
 Launch the radar-expN.launch to get the launch file for each experiment. They are slightly different due to different static transforms between the sensors, and slightly different launch parameters.
