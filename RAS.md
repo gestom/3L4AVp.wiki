@@ -28,22 +28,18 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 Experiment 3's rosbags are in the _multi_ folder.
 
-To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
+To recreate this experiment, make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
 
-  `roslaunch radar radar-exp3.launch`
-  `rosbag play --clock one-before-training.bag`
+### Experiment 3 training phase
 
-This will train the networks.
-For the purposes of recreating the graphs, we then remove the training information:
+Then, source your environment, and launch the training: `roslaunch radar radar-exp3.launch`
+Run the rosbag: `rosbag play -r 1 --clock experiment_3_testing.bag`. Use a slower rate if you use a weaker machine.
+Once the system is trained, you can run the evaluation
 
-`echo "" > ~/.ros/log/latest/sensor-fusion-*.log && echo "" > ~/.ros/log/latest/evaluator-*.log`
+### Experiment 3 evaluation phase
 
-We must start the ground truth module. cd to the multi folder and run the gt.py script.
-
-Now, you can run the rosbag with multiple people walking round:
-
-  `rosbag play --clock two.bag`
-
+First, start the ground truth module: `roscd multi;python gt.py` TODO.
+Run the rosbag with multiple people walking around:  `rosbag play --clock -r 1 experiment_3_testing.bag`
 
 # Graphing the results
 
