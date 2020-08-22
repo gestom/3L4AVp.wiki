@@ -1,10 +1,34 @@
+To install, follow the instructions on the install tab on the right.
+
 The rosbags for the experiments can be found in the corresponding folders [HERE](https://drive.google.com/drive/folders/1ewSknUkwIgnAHL0Rj3UMIZwwnz311pxh?usp=sharing).
 
-Please clone the repository and use the deep_radar branch!
+There is one folder corresponding to each experiment.
 
-You can do that like this: `git clone --single-branch --branch deep_radar https://github.com/gestom/3L4AVp.git`
+#Experiment 1
 
-There are 3 launch files to use in: 
-`3L4AVp/radar/launch/`
+The smoke folder is for experiment 1.
+
+To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
+  `roslaunch radar radar-exp1.launch`
+  `rosbag play --clock dataset-002.bag`
+
+
+#Experiment 2
+
+In the rosbags folder, moving is for experiment 2.
+
+To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
+  `roslaunch radar radar-exp2.launch`
+  `rosbag play --clock radar2.bag`
+
+
+#Experiment 3
+
+Experiment 3's rosbags are in the multi 
+
+To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
+  `roslaunch radar radar-exp1.launch`
+  `rosbag play --clock dataset-002.bag`
+
 
 Launch the radar-expN.launch to get the launch file for each experiment. They are slightly different due to different static transforms between the sensors, and slightly different launch parameters.
