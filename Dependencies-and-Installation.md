@@ -11,7 +11,7 @@ Create a catkin workspace.
 
 Then, in the src folder, you will need to install the following packages:
 
-  `git clone https://github.com/gestom/3L4AVp.git`
+  `git clone --branch deep-radar https://github.com/gestom/3L4AVp.git`
 
 Then, run `catkin_make`
 
