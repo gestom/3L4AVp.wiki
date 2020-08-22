@@ -36,7 +36,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 This will train the networks.
 For the purposes of recreating the graphs, we then remove the training information:
 
-`echo "" > ~/.ros/log/latest/sensor-fusion-8.log && echo "" > ~/.ros/log/latest/evaluator-4.log`
+`echo "" > ~/.ros/log/latest/sensor-fusion-*.log && echo "" > ~/.ros/log/latest/evaluator-*.log`
 
 We must start the ground truth module. cd to the multi folder and run the gt.py script.
 
