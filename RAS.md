@@ -52,3 +52,9 @@ After each experiment, the results will be saved into `~/.ros/log/latest`
 The important files are `evaluator.log` and `sensor_fusion.log`
 
 Copy the sensor fusion log into the evaluator package, and you can run 
+
+Note that this code is running non-deterministic algorithms, therefore your graphs will vary.
+
+If your results take longer to converge than the reference version, it could be that the training is struggling to keep up with the incoming data.
+Probably, this is because the methods are training on the CPU, perhaps a single core.
+To fix this, ideally, you should make sure you are using the `tensorflow-gpu` rather than `tensorflow` python module, and make sure that tensorflow can see your GPU and is running the code there. Alternatively, you can slow down the replay of the rosbag eg. `rosbag play --clock file.bag -r 0.1` to run at 1/10th speed.
