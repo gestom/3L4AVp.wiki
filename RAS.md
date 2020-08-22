@@ -43,4 +43,10 @@ Now, you can run the rosbag with multiple people walking round:
   `rosbag play --clock two.bag`
 
 
-Launch the radar-expN.launch to get the launch file for each experiment. They are slightly different due to different static transforms between the sensors, and slightly different launch parameters.
+# Graphing the results
+
+After each experiment, the results will be saved into `~/.ros/log/latest`
+
+The important files are `evaluator.log` and `sensor_fusion.log`
+
+Copy the sensor fusion log into the evaluator package, and you can run 
