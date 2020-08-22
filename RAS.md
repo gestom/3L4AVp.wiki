@@ -38,6 +38,8 @@ For the purposes of recreating the graphs, we then remove the training informati
 
 `echo "" > ~/.ros/log/latest/sensor-fusion-8.log && echo "" > ~/.ros/log/latest/evaluator-4.log`
 
+We must start the ground truth module. cd to the multi folder and run the gt.py script.
+
 Now, you can run the rosbag with multiple people walking round:
 
   `rosbag play --clock two.bag`
