@@ -4,7 +4,7 @@ Before starting, you will need ROS:
 
 You will also need:
 
-`liborocos-bfl-dev`
+`sudo apt-get install liborocos-bfl-dev`
 
 Create a catkin workspace.
 
@@ -23,4 +23,7 @@ To use online learning for radar-based human model (radar_detector_ol.cpp), make
     You have libsvm (sudo apt-get install libsvm-dev libsvm-tools)
     You have grid.py (must be executable chmod +x) in .ros
 
+For the Pointnet, you will also need:
+
+  `pip install h5py tensorflow-gpu`
 
