@@ -4,7 +4,7 @@ The rosbags for the experiments can be found in the corresponding folders [HERE]
 
 There is one folder corresponding to each experiment.
 
-#Experiment 1
+# Experiment 1
 
 The smoke folder is for experiment 1.
 
@@ -13,7 +13,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
   `rosbag play --clock dataset-002.bag`
 
 
-#Experiment 2
+# Experiment 2
 
 In the rosbags folder, moving is for experiment 2.
 
@@ -22,7 +22,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
   `rosbag play --clock radar2.bag`
 
 
-#Experiment 3
+# Experiment 3
 
 Experiment 3's rosbags are in the multi 
 
