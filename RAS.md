@@ -26,7 +26,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 # Experiment 3
 
-Experiment 3's rosbags are in the multi 
+Experiment 3's rosbags are in the multi folder.
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
 
