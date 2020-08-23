@@ -38,7 +38,6 @@ Once the system is trained, you can run the evaluation
 
 ### Experiment 3 evaluation phase
 
-First, start the ground truth module: `roscd multi;python gt.py` TODO.
 Run the rosbag with multiple people walking around:  `rosbag play --clock -r 1 experiment_3_testing.bag`
 
 # Graphing the results
