@@ -1,26 +1,25 @@
-Before starting, you will need ROS:
+Our work was performed on machines running Ubuntu Linux 18.04 and using ROS Melodic. It should work with other distributions and versions but has not been tested.
 
-  http://wiki.ros.org/melodic/Installation/Ubuntu
+First, make sure you have ROS Melodic, which can be downloaded here:
 
-You will also need:
+  `http://wiki.ros.org/melodic/Installation/Ubuntu`
 
-`sudo apt-get install liborocos-bfl-dev`
-`sudo apt-get install ros-melodic-leg-detector`
+You will also need the leg detector and bayesian filtering libraries, and libSVM:
+
+  `sudo apt-get install liborocos-bfl-dev ros-melodic-leg-detector libsvm-dev libsvm-tools`
 
 Create a catkin workspace.
 
-Then, in the src folder, you will need to install the following packages:
+Then, in the `src` folder, you will need to install the following packages:
 
   `git clone --branch deep-radar https://github.com/gestom/3L4AVp.git`
 
 Then, run `catkin_make`
 
-To use online learning for radar-based human model (radar_detector_ol.cpp), make sure:
+The SVM online learning requires you to move `radar/grid.py` into `~/.ros`, and to make it executable `chmod +x grid.py`
 
-    You have libsvm (sudo apt-get install libsvm-dev libsvm-tools)
-    You copy radar/grid.py into ~/.ros and make it executable chmod +x)
-
-For the Pointnet, you will also need:
+Finally, for Pointnet, you will also need install tensorflow. You should make sure you have the nvidia drivers installed correctly, and then run:
 
   `pip install h5py tensorflow-gpu`
 
+Note that you can just install it without the `-gpu` flag, or without the nvidia drivers installed, which will run on the CPU, but this may affect real-time training performance and the results you get.
