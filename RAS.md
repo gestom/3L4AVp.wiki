@@ -22,7 +22,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 # Experiment 3
 
-To recreate this experiment, make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
+To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
 
 Choose which person to dump to the logs by editing `radar/launch/radar-exp3.launch`. Look for the line `<param name="person" type="int" value="0">` and change the value accordingly. The value is zero-indexed and defaults to the first person found (person 0).
 
