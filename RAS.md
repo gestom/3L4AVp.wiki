@@ -6,8 +6,6 @@ There is one folder corresponding to each experiment.
 
 # Experiment 1
 
-The smoke folder is for experiment 1.
-
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
 
   `roslaunch radar radar-exp1.launch`
@@ -15,8 +13,6 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 
 # Experiment 2
-
-In the rosbags folder, moving is for experiment 2.
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
 
@@ -26,14 +22,12 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 # Experiment 3
 
-Experiment 3's rosbags are in the _multi_ folder.
-
 To recreate this experiment, make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
 
 ### Experiment 3 training phase
 
 Then, source your environment, and launch the training: `roslaunch radar radar-exp3.launch`
-Run the rosbag: `rosbag play -r 1 --clock experiment_3_testing.bag`. Use a slower rate if you use a weaker machine.
+Run the rosbag: `rosbag play -r 1 --clock experiment_3_training.bag`. Use a slower rate if you use a weaker machine.
 Once the system is trained, you can run the evaluation
 
 ### Experiment 3 evaluation phase
