@@ -11,6 +11,7 @@ Note that the results of each experiment are saved into `~/.ros/log/latest`. At 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
 
   `roslaunch radar radar-exp1.launch`
+
   `rosbag play --clock dataset-002.bag`
 
 
@@ -19,6 +20,7 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
 
   `roslaunch radar radar-exp2.launch`
+
   `rosbag play --clock radar2.bag`
 
 
@@ -26,7 +28,8 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
 
-Choose which person to dump to the logs by editing `radar/launch/radar-exp3.launch`. Look for the line `<param name="person" type="int" value="0">` and change the value accordingly. The value is zero-indexed and defaults to the first person found (person 0).
+Choose which person to dump to the logs by editing `radar/launch/radar-exp3.launch`. 
+Look for the line `<param name="person" type="int" value="0">` and change the value accordingly. The value is zero-indexed and defaults to the first person found (person 0).
 
 ### Experiment 3 training phase
 
@@ -46,8 +49,8 @@ The important files are `evaluator.log` and `sensor_fusion.log`
 
 Copy the sensor fusion log into the evaluator package, and you can run 
 
-Note that this code is running non-deterministic algorithms, therefore your graphs will vary.
+Note that this code is running non-deterministic algorithms, therefore your graphs _will_ vary.
 
 If your results take longer to converge than the reference version, it could be that the training is struggling to keep up with the incoming data.
 Probably, this is because the methods are training on the CPU, perhaps a single core.
-To fix this, ideally, you should make sure you are using the `tensorflow-gpu` rather than `tensorflow` python module, and make sure that tensorflow can see your GPU and is running the code there. Alternatively, you can slow down the replay of the rosbag eg. `rosbag play --clock file.bag -r 0.1` to run at 1/10th speed.
+To fix this, ideally, you should make sure you are using the `tensorflow-gpu` rather than `tensorflow` python module, make sure the correct nvidia drivers are installed, and make sure that tensorflow can see your GPU and is running the code there. Alternatively, you can slow down the replay of the rosbag eg. `rosbag play --clock file.bag -r 0.1` to run at 1/10th speed.
