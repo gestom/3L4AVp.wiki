@@ -24,6 +24,8 @@ To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. T
 
 To recreate this experiment, make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
 
+Choose which person to dump to the logs by editing `radar/launch/radar-exp3.launch`. Look for the line `<param name="person" type="int" value="0">` and change the value accordingly. The value is zero-indexed and defaults to the first person found (person 0).
+
 ### Experiment 3 training phase
 
 Then, source your environment, and launch the training: `roslaunch radar radar-exp3.launch`
