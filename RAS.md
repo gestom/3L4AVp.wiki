@@ -4,6 +4,8 @@ The rosbags for the experiments can be found in the corresponding folders [HERE]
 
 There is one folder corresponding to each experiment.
 
+Note that the results of each experiment are saved into `~/.ros/log/latest`. At the bottom of the page, there is a section on how to create the graphs from these. If you run another experiment, it will overwrite the logs of the last one!
+
 # Experiment 1
 
 To recreate this experiment, download the rosbag. Source your compiled 3L4AVp. Then run:
