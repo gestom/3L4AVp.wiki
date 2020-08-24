@@ -34,7 +34,7 @@ Then, source your environment, and launch the training: `roslaunch radar radar-e
 
 Run the rosbag: `rosbag play -r 0.1 --clock experiment_3_training.bag`, where `-r 0.1` tells the system to playback at 0.1x speed.
 Use a faster or slower rate if your machine is more/less powerful.
-Once the system is trained, you can run the evaluation
+Once the system is trained, you must remove the training logs using `rm ~/.ros/log/latest/*` then you can run the evaluation.
 
 ### Experiment 3 evaluation phase
 
