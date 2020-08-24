@@ -38,7 +38,7 @@ Once the system is trained, you must remove the training logs using `rm ~/.ros/l
 
 ### Experiment 3 evaluation phase
 
-Run the rosbag with multiple people walking around:  `rosbag play --clock -r 1 experiment_3_testing.bag`
+Run the rosbag with multiple people walking around:  `rosbag play --clock -r 0.1 experiment_3_testing.bag`
 
 # Graphing the results
 
