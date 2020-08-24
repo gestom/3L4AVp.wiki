@@ -32,7 +32,8 @@ To recreate this experiment, download the rosbags from the top of the page corre
 
 Then, source your environment, and launch the training: `roslaunch radar radar-exp3.launch personToTrack:=0` where `0` is the person index that will be evaluated in the sensor fusion results. Thus, to run the experiment evaluating the second person, re-run this section with the value set to `1`.
 
-Run the rosbag: `rosbag play -r 1 --clock experiment_3_training.bag`. Use a slower rate if you use a weaker machine.
+Run the rosbag: `rosbag play -r 0.1 --clock experiment_3_training.bag`, where `-r 0.1` tells the system to playback at 0.1x speed.
+Use a faster or slower rate if your machine is more/less powerful.
 Once the system is trained, you can run the evaluation
 
 ### Experiment 3 evaluation phase
