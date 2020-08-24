@@ -28,11 +28,10 @@ To recreate this experiment, download the rosbags from the top of the page corre
 
 To recreate this experiment, download the rosbags from the top of the page corresponding to experiment 3. Source your compiled 3L4AVp. Make sure the folder `~/.ros/log/latest` does not contain any `sensor_fusion` logs:  `rm ~/.ros/log/latest/sensor_fusion*`.
 
-Choose which person to dump to the logs by editing `radar/launch/radar-exp3.launch personToTrack:=0` where `0` is the person index that will be evaluated in the .
-
 ### Experiment 3 training phase
 
-Then, source your environment, and launch the training: `roslaunch radar radar-exp3.launch`
+Then, source your environment, and launch the training: `roslaunch radar radar-exp3.launch personToTrack:=0` where `0` is the person index that will be evaluated in the sensor fusion results.
+
 Run the rosbag: `rosbag play -r 1 --clock experiment_3_training.bag`. Use a slower rate if you use a weaker machine.
 Once the system is trained, you can run the evaluation
 
