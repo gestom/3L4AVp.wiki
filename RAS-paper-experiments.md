@@ -8,14 +8,13 @@ Note that the results of each experiment are saved into `~/.ros/log/latest`. At 
 
 ## Experiment 1
 
-The rosbag is from the second batch, but you can use the first half as the first batch, for calibation. As mentioned in chapter 4.4.
-
 To recreate this experiment, download the rosbags from the top of the page corresponding to experiment 1. Source your compiled 3L4AVp. Then run:
 
   `roslaunch radar radar-exp1.launch`
 
   `rosbag play --clock dataset-002.bag`
 
+The rosbag is from the second batch, but you can use the first half as the first batch, for calibation. As mentioned in chapter 4.4.
 
 ## Experiment 2
 
